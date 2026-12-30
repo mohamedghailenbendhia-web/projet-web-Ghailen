@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Le Jasmin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#accueil">Le Jasmin</a>
+    <button id="btnMenu" aria-label="Menu">&#9776;</button>
+    <nav id="menu">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#menujour">Menu du jour</a>
+      <a href="boissons.html">Boissons</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réservation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil">
+      <div class="texte">
+        <h1>Restaurant Le Jasmin</h1>
+        <p>Cuisine tunisienne faite maison, à La Manouba</p>
+        <a class="bouton" href="#reservation">Réserver une table</a>
+      </div>
+      <img src="images/porte.svg" alt="Porte bleue du restaurant">
+    </section>
+    <div class="carreaux"></div>
+
+    <section id="carte">
+      <h2>Notre carte</h2>
+      <div class="plats">
+        <article class="plat">
+          <img src="images/brik.svg" alt="Brik à l'oeuf">
+          <h3>Brik à l'oeuf</h3>
+          <p>Feuille de malsouka, oeuf, thon et persil</p>
+          <span class="prix">5 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/salade.svg" alt="Salade tunisienne">
+          <h3>Salade tunisienne</h3>
+          <p>Tomate, concombre, oignon et olives</p>
+          <span class="prix">8 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/couscous.svg" alt="Couscous à l'agneau">
+          <h3>Couscous à l'agneau</h3>
+          <p>Semoule, agneau, pois chiches et légumes</p>
+          <span class="prix">24 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/ojja.svg" alt="Ojja merguez">
+          <h3>Ojja merguez</h3>
+          <p>Sauce tomate piquante, merguez et oeufs</p>
+          <span class="prix">16 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/makroudh.svg" alt="Makroudh">
+          <h3>Makroudh</h3>
+          <p>Gâteau de semoule aux dattes et au miel</p>
+          <span class="prix">6 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/the.svg" alt="Thé à la menthe">
+          <h3>Thé à la menthe</h3>
+          <p>Servi avec des pignons</p>
+          <span class="prix">3 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/lablabi.svg" alt="Lablabi">
+          <h3>Lablabi</h3>
+          <p>Pois chiches, pain, oeuf, cumin et harissa</p>
+          <span class="prix">7 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/tajine.svg" alt="Tajine tunisien">
+          <h3>Tajine tunisien</h3>
+          <p>Oeufs, poulet, pomme de terre et fromage</p>
+          <span class="prix">9 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+        <article class="plat">
+          <img src="images/bambalouni.svg" alt="Bambalouni">
+          <h3>Bambalouni</h3>
+          <p>Beignet chaud au sucre</p>
+          <span class="prix">2 DT</span>
+          <a class="lien" href="#reservation">Réserver</a>
+        </article>
+      </div>
+      <p class="centre"><a class="bouton" href="boissons.html">Voir les boissons et les desserts</a></p>
+    </section>
+
+    <section id="menujour">
+      <div class="contenu">
+        <h2>Menu du jour</h2>
+        <p>Une entrée, un plat et un dessert pour 28 DT, servi le midi du mardi au vendredi.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Jour</th>
+              <th>Entrée</th>
+              <th>Plat</th>
+              <th>Dessert</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mardi</td>
+              <td>Salade tunisienne</td>
+              <td>Ojja merguez</td>
+              <td>Makroudh</td>
+            </tr>
+            <tr>
+              <td>Mercredi</td>
+              <td>Brik à l'oeuf</td>
+              <td>Tajine tunisien</td>
+              <td>Fruits de saison</td>
+            </tr>
+            <tr>
+              <td>Jeudi</td>
+              <td>Lablabi</td>
+              <td>Poisson grillé</td>
+              <td>Bambalouni</td>
+            </tr>
+            <tr>
+              <td>Vendredi</td>
+              <td>Salade tunisienne</td>
+              <td>Couscous à l'agneau</td>
+              <td>Makroudh</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <img src="images/salle.svg" alt="Salle du restaurant">
+      <div>
+        <h2>À propos</h2>
+        <p>
+          Le Jasmin est un petit restaurant familial ouvert en 2010 à La Manouba.
+          Nous préparons chaque jour des plats traditionnels avec des produits
+          frais du marché.
+        </p>
+        <p>
+          La salle peut accueillir 40 personnes et nous avons aussi une terrasse
+          pour l'été.
+        </p>
+        <ul>
+          <li>Pain et harissa faits sur place</li>
+          <li>Plats à emporter</li>
+          <li>Plats végétariens sur demande</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reservation">
+      <div>
+        <h2>Réservation</h2>
+        <form id="formulaire" novalidate>
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" placeholder="Votre nom">
+          <p class="erreur" id="erreurNom"></p>
+
+          <label for="date">Date</label>
+          <input type="date" id="date">
+          <p class="erreur" id="erreurDate"></p>
+
+          <label for="personnes">Nombre de personnes</label>
+          <input type="number" id="personnes" min="1" max="10">
+          <p class="erreur" id="erreurPersonnes"></p>
+
+          <input type="submit" value="Réserver">
+        </form>
+        <p id="message"></p>
+      </div>
+      <aside>
+        <h3>Avant de réserver</h3>
+        <ul>
+          <li>Votre table est gardée 15 minutes.</li>
+          <li>Pour plus de 10 personnes, appelez-nous au <a href="tel:71000000">71 000 000</a>.</li>
+          <li>Le couscous est préparé en quantité limitée : pensez à le commander à l'avance.</li>
+          <li>Pour annuler, prévenez-nous la veille.</li>
+        </ul>
+        <img src="images/the.svg" alt="Thé à la menthe">
+        <p>Le thé à la menthe est offert à chaque réservation.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <h3>Horaires</h3>
+      <p>Mardi - Vendredi : 12h - 22h</p>
+      <p>Samedi - Dimanche : 12h - 23h</p>
+      <p>Lundi : fermé</p>
+    </div>
+    <div>
+      <h3>Coordonnées</h3>
+      <p>12 rue des Orangers, La Manouba</p>
+      <p>Tél : <a href="tel:71000000">71 000 000</a></p>
+      <p>Email : <a href="mailto:contact@lejasmin.example">contact@lejasmin.example</a></p>
+    </div>
+    <div>
+      <h3>Accès</h3>
+      <p>Parking gratuit derrière le restaurant</p>
+      <p>À 5 minutes à pied du métro</p>
+      <p>Terrasse accessible en fauteuil roulant</p>
+      <p><a href="#accueil">Retour en haut</a></p>
+    </div>
+  </footer>
+
+  <script src="menu.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
