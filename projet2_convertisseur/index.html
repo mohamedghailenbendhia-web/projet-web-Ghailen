@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Convertisseur</a>
+    <a href="formules.html">Formules</a>
+    <a href="formules.html#longueur">Longueur</a>
+    <a href="formules.html#masse">Masse</a>
+    <a href="formules.html#temperature">Température</a>
+  </nav>
+
+  <main>
+    <div class="boite">
+      <div class="regle"></div>
+      <h1>Convertisseur d'unités</h1>
+
+      <label for="categorie">Catégorie</label>
+      <select id="categorie">
+        <option value="longueur">Longueur</option>
+        <option value="masse">Masse</option>
+        <option value="temperature">Température</option>
+      </select>
+
+      <label for="valeur">Valeur à convertir</label>
+      <input type="text" id="valeur" value="1">
+
+      <div class="unites">
+        <div>
+          <label for="depart">De</label>
+          <select id="depart"></select>
+        </div>
+        <button id="inverser" title="Inverser les unités">&#8644;</button>
+        <div>
+          <label for="arrivee">Vers</label>
+          <select id="arrivee"></select>
+        </div>
+      </div>
+
+      <p id="resultat"></p>
+    </div>
+
+    <div class="boite">
+      <img id="image" src="images/longueur.svg" alt="">
+      <h2>Dans toutes les unités</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Unité</th>
+            <th>Valeur</th>
+          </tr>
+        </thead>
+        <tbody id="tableau"></tbody>
+      </table>
+    </div>
+
+    <div class="boite large">
+      <div>
+        <h2>Quelques repères</h2>
+        <ul id="reperes"></ul>
+      </div>
+      <div>
+        <h2>Comment on calcule</h2>
+        <p id="methode"></p>
+        <p><a id="lienFormules" href="formules.html#longueur">Voir toutes les formules</a></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

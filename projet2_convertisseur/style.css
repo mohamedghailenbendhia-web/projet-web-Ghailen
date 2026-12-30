@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+}
+
+/* fond quadrillé comme un tapis de découpe */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  font-family: Verdana, Geneva, sans-serif;
+  color: #23302c;
+  background-color: #2f6f62;
+  background-image:
+    linear-gradient(#458577 1px, transparent 1px),
+    linear-gradient(90deg, #458577 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* menu */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #1f4d44;
+}
+
+nav a {
+  padding: 18px 22px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #23302c;
+  background-color: #f6c945;
+}
+
+main a {
+  color: #2f6f62;
+  font-weight: bold;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  width: 100%;
+  max-width: 1360px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.boite {
+  padding: 0 35px 35px 35px;
+  background-color: white;
+  box-shadow: 8px 8px 0 #1f4d44;
+}
+
+/* graduations de la règle */
+.regle {
+  height: 46px;
+  margin: 0 -35px 30px -35px;
+  background-color: #f6c945;
+  background-image:
+    repeating-linear-gradient(90deg, #23302c 0, #23302c 2px, transparent 2px, transparent 50px),
+    repeating-linear-gradient(90deg, #23302c 0, #23302c 1px, transparent 1px, transparent 10px);
+  background-size: 100% 26px, 100% 13px;
+  background-repeat: no-repeat;
+}
+
+h1 {
+  margin: 0 0 25px 0;
+  font-size: 34px;
+}
+
+h2 {
+  margin: 0 0 12px 0;
+  font-size: 24px;
+}
+
+#image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 35px 0 25px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #b7c9c4;
+}
+
+th {
+  font-size: 16px;
+  background-color: #e4f0ed;
+}
+
+/* unité choisie */
+tr.actif {
+  font-weight: bold;
+  background-color: #fdeeb9;
+}
+
+/* boite du bas sur toute la largeur */
+.large {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding-top: 30px;
+}
+
+.large ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.large li {
+  margin-bottom: 8px;
+}
+
+#methode {
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* page des formules */
+.page {
+  grid-template-columns: 1fr;
+}
+
+.formule {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 40px;
+  padding-top: 35px;
+}
+
+.formule img {
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 2px solid #b7c9c4;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 19px;
+  color: #23302c;
+  background-color: white;
+}
+
+#valeur {
+  font-size: 34px;
+  font-weight: bold;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2f6f62;
+  background-color: #f0f7f5;
+}
+
+.unites {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.unites div {
+  flex: 1;
+}
+
+#inverser {
+  width: 48px;
+  height: 48px;
+  margin-top: 3px;
+  font-size: 22px;
+  color: #23302c;
+  background-color: #f6c945;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+#inverser:hover,
+#inverser:focus {
+  transform: rotate(180deg);
+}
+
+#resultat {
+  margin: 10px 0 0 0;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  background-color: #2f6f62;
+  border-radius: 4px;
+  overflow-wrap: break-word;
+}
+
+#resultat.erreur {
+  font-size: 16px;
+  color: #a32116;
+  background-color: #fbe3df;
+}
+
+@media (max-width: 850px) {
+  main {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+
+  .formule {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .large {
+    grid-column: auto;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 450px) {
+  .boite {
+    padding: 0 20px 25px 20px;
+  }
+
+  .large {
+    padding-top: 25px;
+  }
+
+  .regle {
+    margin: 0 -20px 25px -20px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  nav a {
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  th,
+  td {
+    padding: 9px 5px;
+    font-size: 15px;
+  }
+
+  .unites {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  #inverser {
+    align-self: center;
+    margin: 0;
+  }
+}

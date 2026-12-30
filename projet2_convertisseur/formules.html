@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formules de conversion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Convertisseur</a>
+    <a href="formules.html">Formules</a>
+    <a href="formules.html#longueur">Longueur</a>
+    <a href="formules.html#masse">Masse</a>
+    <a href="formules.html#temperature">Température</a>
+  </nav>
+
+  <main class="page">
+    <div class="boite">
+      <div class="regle"></div>
+      <h1>Formules de conversion</h1>
+      <p>Pour convertir une longueur ou une masse, on multiplie la valeur par le nombre du tableau pour passer en mètres ou en grammes. Pour l'opération inverse, on divise.</p>
+    </div>
+
+    <div class="boite formule" id="longueur">
+      <img src="images/longueur.svg" alt="Longueur">
+      <div>
+        <h2>Longueur</h2>
+        <table>
+          <tr>
+            <th>Unité</th>
+            <th>En mètres</th>
+            <th>Exemple</th>
+          </tr>
+          <tr>
+            <td>1 mm</td>
+            <td>0,001 m</td>
+            <td>500 mm = 0,5 m</td>
+          </tr>
+          <tr>
+            <td>1 cm</td>
+            <td>0,01 m</td>
+            <td>250 cm = 2,5 m</td>
+          </tr>
+          <tr>
+            <td>1 km</td>
+            <td>1000 m</td>
+            <td>3 km = 3000 m</td>
+          </tr>
+          <tr>
+            <td>1 pouce</td>
+            <td>0,0254 m</td>
+            <td>10 pouces = 0,254 m</td>
+          </tr>
+          <tr>
+            <td>1 pied</td>
+            <td>0,3048 m</td>
+            <td>6 pieds = 1,8288 m</td>
+          </tr>
+        </table>
+        <p><a href="index.html">Faire une conversion</a></p>
+      </div>
+    </div>
+
+    <div class="boite formule" id="masse">
+      <img src="images/masse.svg" alt="Masse">
+      <div>
+        <h2>Masse</h2>
+        <table>
+          <tr>
+            <th>Unité</th>
+            <th>En grammes</th>
+            <th>Exemple</th>
+          </tr>
+          <tr>
+            <td>1 mg</td>
+            <td>0,001 g</td>
+            <td>500 mg = 0,5 g</td>
+          </tr>
+          <tr>
+            <td>1 kg</td>
+            <td>1000 g</td>
+            <td>2 kg = 2000 g</td>
+          </tr>
+          <tr>
+            <td>1 tonne</td>
+            <td>1 000 000 g</td>
+            <td>2 tonnes = 2 000 000 g</td>
+          </tr>
+          <tr>
+            <td>1 livre</td>
+            <td>453,592 g</td>
+            <td>10 livres = 4535,92 g</td>
+          </tr>
+        </table>
+        <p><a href="index.html">Faire une conversion</a></p>
+      </div>
+    </div>
+
+    <div class="boite formule" id="temperature">
+      <img src="images/temperature.svg" alt="Température">
+      <div>
+        <h2>Température</h2>
+        <table>
+          <tr>
+            <th>Conversion</th>
+            <th>Formule</th>
+            <th>Exemple</th>
+          </tr>
+          <tr>
+            <td>°C vers °F</td>
+            <td>°C × 9 / 5 + 32</td>
+            <td>20 °C = 68 °F</td>
+          </tr>
+          <tr>
+            <td>°F vers °C</td>
+            <td>(°F - 32) × 5 / 9</td>
+            <td>50 °F = 10 °C</td>
+          </tr>
+          <tr>
+            <td>°C vers K</td>
+            <td>°C + 273,15</td>
+            <td>20 °C = 293,15 K</td>
+          </tr>
+          <tr>
+            <td>K vers °C</td>
+            <td>K - 273,15</td>
+            <td>300 K = 26,85 °C</td>
+          </tr>
+        </table>
+        <p><a href="index.html">Faire une conversion</a></p>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
