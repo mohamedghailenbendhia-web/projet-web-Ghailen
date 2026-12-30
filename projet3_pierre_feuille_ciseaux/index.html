@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre Feuille Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Jouer</a>
+    <a href="regles.html">Règles</a>
+    <a href="regles.html#tableau">Qui bat qui ?</a>
+    <a href="regles.html#conseils">Conseils</a>
+  </nav>
+
+  <h1>Pierre - Feuille - Ciseaux</h1>
+  <p>Le premier à 5 points gagne la partie</p>
+
+  <main>
+    <section class="panneau">
+      <h2>Règles du jeu</h2>
+      <p class="regle"><span>&#9994;</span> La pierre casse les ciseaux</p>
+      <p class="regle"><span>&#9995;</span> La feuille recouvre la pierre</p>
+      <p class="regle"><span>&#9996;</span> Les ciseaux coupent la feuille</p>
+      <p>Si les deux choix sont identiques, il y a égalité et personne ne marque de point.</p>
+      <h2>Astuce</h2>
+      <p>L'ordinateur choisit au hasard : il a une chance sur trois de jouer chaque signe. Impossible de deviner !</p>
+      <p><a href="regles.html">Lire toutes les règles</a></p>
+    </section>
+
+    <section class="jeu">
+      <div class="table">
+        <div class="joueur">
+          <h2>Vous</h2>
+          <div class="main" id="mainJoueur">&#9994;</div>
+          <span class="score" id="scoreJoueur">0</span>
+        </div>
+        <div class="joueur">
+          <h2>Ordinateur</h2>
+          <div class="main" id="mainOrdi">&#9994;</div>
+          <span class="score" id="scoreOrdi">0</span>
+        </div>
+      </div>
+
+      <p id="resultat">À vous de jouer</p>
+      <p id="details">Choisissez pierre, feuille ou ciseaux</p>
+
+      <div class="choix">
+        <button class="pierre" data-choix="pierre">&#9994;<span>Pierre</span></button>
+        <button class="feuille" data-choix="feuille">&#9995;<span>Feuille</span></button>
+        <button class="ciseaux" data-choix="ciseaux">&#9996;<span>Ciseaux</span></button>
+      </div>
+
+      <button id="rejouer">Rejouer / Réinitialiser</button>
+    </section>
+
+    <section class="panneau">
+      <h2>Statistiques</h2>
+      <table>
+        <tr>
+          <td>Manches jouées</td>
+          <td id="nbManches">0</td>
+        </tr>
+        <tr>
+          <td>Gagnées</td>
+          <td id="nbGagnees">0</td>
+        </tr>
+        <tr>
+          <td>Perdues</td>
+          <td id="nbPerdues">0</td>
+        </tr>
+        <tr>
+          <td>Égalités</td>
+          <td id="nbEgalites">0</td>
+        </tr>
+      </table>
+      <h2>Historique</h2>
+      <p id="vide">Aucune manche jouée pour le moment.</p>
+      <ol id="historique"></ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

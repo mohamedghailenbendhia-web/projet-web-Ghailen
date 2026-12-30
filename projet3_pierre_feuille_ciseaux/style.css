@@ -1,0 +1,366 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 25px 15px 50px 15px;
+  text-align: center;
+  font-size: 18px;
+  font-family: "Comic Sans MS", "Trebuchet MS", Verdana, sans-serif;
+  color: #22223b;
+  background-color: #ffd84d;
+}
+
+h1 {
+  margin: 0;
+  font-size: 48px;
+}
+
+/* menu */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+nav a {
+  padding: 10px 22px;
+  color: #22223b;
+  font-weight: bold;
+  text-decoration: none;
+  background-color: white;
+  border: 3px solid #22223b;
+  border-radius: 30px;
+}
+
+nav a:hover {
+  color: white;
+  background-color: #22223b;
+}
+
+.panneau a {
+  color: #1d5fa8;
+  font-weight: bold;
+}
+
+/* page des règles */
+.page {
+  display: grid;
+  gap: 30px;
+  width: 100%;
+  max-width: 950px;
+  margin: 25px auto 0 auto;
+}
+
+.page .panneau {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.page li {
+  margin-bottom: 8px;
+}
+
+.resultats th,
+.resultats td,
+.resultats td:last-child {
+  padding: 12px 5px;
+  text-align: center;
+  font-weight: bold;
+  border: 2px solid #22223b;
+}
+
+.resultats th {
+  background-color: #bfe3ff;
+}
+
+.bouton {
+  justify-self: center;
+  padding: 16px 35px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  background-color: #22223b;
+  border-radius: 40px;
+}
+
+.bouton:hover {
+  background-color: #44446b;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 660px 1fr;
+  gap: 35px;
+  width: 100%;
+  max-width: 1560px;
+  margin: 25px auto 0 auto;
+}
+
+/* panneaux à gauche et à droite */
+.panneau {
+  align-self: start;
+  padding: 20px;
+  text-align: left;
+  line-height: 1.5;
+  background-color: white;
+  border: 4px solid #22223b;
+  border-radius: 20px;
+}
+
+.panneau h2 {
+  margin: 0 0 10px 0;
+  font-size: 25px;
+}
+
+.regle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px 0;
+}
+
+.regle span {
+  font-size: 34px;
+}
+
+table {
+  width: 100%;
+  margin-bottom: 25px;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 7px 0;
+  border-bottom: 2px dashed #ffd84d;
+}
+
+td:last-child {
+  text-align: right;
+  font-weight: bold;
+}
+
+/* les deux joueurs */
+.table {
+  display: flex;
+  margin-bottom: 25px;
+  background-color: white;
+  border: 4px solid #22223b;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.joueur {
+  flex: 1;
+  padding: 15px;
+  background-color: #bfe3ff;
+}
+
+.joueur:last-child {
+  background-color: #ffc9bd;
+  border-left: 4px solid #22223b;
+}
+
+.joueur h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.main {
+  font-size: 120px;
+  line-height: 1.3;
+}
+
+/* les mains se font face */
+#mainJoueur {
+  transform: rotate(90deg);
+}
+
+#mainOrdi {
+  transform: rotate(-90deg) scaleX(-1);
+}
+
+.score {
+  font-size: 52px;
+  font-weight: bold;
+}
+
+#resultat {
+  margin: 0;
+  min-height: 45px;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#details {
+  margin: 5px 0 25px 0;
+}
+
+.gagne {
+  color: #14692f;
+}
+
+.perdu {
+  color: #b3200e;
+}
+
+.egalite {
+  color: #22223b;
+}
+
+.animation {
+  animation: zoom 0.4s;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0.3);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* boutons de choix */
+.choix {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.choix button {
+  width: 165px;
+  height: 165px;
+  font-family: inherit;
+  font-size: 64px;
+  color: #22223b;
+  border: 4px solid #22223b;
+  border-radius: 50%;
+  box-shadow: 0 6px 0 #22223b;
+  cursor: pointer;
+}
+
+.choix button span {
+  display: block;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.choix .pierre {
+  background-color: #d3d6de;
+}
+
+.choix .feuille {
+  background-color: #b5e39b;
+}
+
+.choix .ciseaux {
+  background-color: #ff9d8a;
+}
+
+.choix button:hover {
+  filter: brightness(1.08);
+}
+
+/* le bouton s'enfonce au clic */
+.choix button:active {
+  transform: translateY(6px);
+  box-shadow: none;
+}
+
+.choix button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+button:focus-visible {
+  outline: 4px solid white;
+}
+
+#rejouer {
+  margin-top: 35px;
+  padding: 15px 32px;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: bold;
+  color: white;
+  background-color: #22223b;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+#rejouer:hover {
+  background-color: #44446b;
+}
+
+#historique {
+  max-height: 300px;
+  margin: 0;
+  padding-left: 28px;
+  overflow-y: auto;
+}
+
+#historique li {
+  padding: 7px;
+  border-bottom: 2px dashed #ffd84d;
+}
+
+@media (max-width: 1250px) {
+  main {
+    grid-template-columns: 1fr;
+    max-width: 660px;
+  }
+
+  .jeu {
+    order: -1;
+  }
+}
+
+@media (max-width: 450px) {
+  h1 {
+    font-size: 26px;
+  }
+
+  nav a {
+    padding: 7px 13px;
+    font-size: 15px;
+  }
+
+  .resultats th,
+  .resultats td {
+    font-size: 14px;
+  }
+
+  .main {
+    font-size: 65px;
+  }
+
+  .choix {
+    gap: 10px;
+  }
+
+  .choix button {
+    width: 100px;
+    height: 100px;
+    font-size: 36px;
+  }
+
+  .choix button span {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animation {
+    animation: none;
+  }
+}

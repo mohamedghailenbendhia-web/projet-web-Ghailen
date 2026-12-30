@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Règles - Pierre Feuille Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Jouer</a>
+    <a href="regles.html">Règles</a>
+    <a href="regles.html#tableau">Qui bat qui ?</a>
+    <a href="regles.html#conseils">Conseils</a>
+  </nav>
+
+  <h1>Les règles du jeu</h1>
+  <p>Un jeu rapide pour deux joueurs, ici contre l'ordinateur</p>
+
+  <div class="page">
+    <section class="panneau">
+      <h2>Déroulement</h2>
+      <ol>
+        <li>Vous choisissez pierre, feuille ou ciseaux.</li>
+        <li>L'ordinateur choisit au hasard.</li>
+        <li>Le signe le plus fort marque un point.</li>
+        <li>Le premier à 5 points gagne la partie.</li>
+      </ol>
+    </section>
+
+    <section class="panneau" id="tableau">
+      <h2>Qui bat qui ?</h2>
+      <table class="resultats">
+        <tr>
+          <th>Vous / Ordinateur</th>
+          <th>&#9994; Pierre</th>
+          <th>&#9995; Feuille</th>
+          <th>&#9996; Ciseaux</th>
+        </tr>
+        <tr>
+          <th>&#9994; Pierre</th>
+          <td class="egalite">Égalité</td>
+          <td class="perdu">Perdu</td>
+          <td class="gagne">Gagné</td>
+        </tr>
+        <tr>
+          <th>&#9995; Feuille</th>
+          <td class="gagne">Gagné</td>
+          <td class="egalite">Égalité</td>
+          <td class="perdu">Perdu</td>
+        </tr>
+        <tr>
+          <th>&#9996; Ciseaux</th>
+          <td class="perdu">Perdu</td>
+          <td class="gagne">Gagné</td>
+          <td class="egalite">Égalité</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="panneau" id="conseils">
+      <h2>Conseils</h2>
+      <ul>
+        <li>Contre l'ordinateur, tous les choix ont la même chance de gagner.</li>
+        <li>Contre un ami, évitez de jouer toujours le même signe.</li>
+        <li>Regardez l'historique pour suivre la partie.</li>
+      </ul>
+      <p>Pour en savoir plus : <a href="https://fr.wikipedia.org/wiki/Pierre-feuille-ciseaux" target="_blank">la page Wikipédia du jeu</a></p>
+    </section>
+
+    <a class="bouton" href="index.html">Commencer une partie</a>
+  </div>
+
+</body>
+</html>
